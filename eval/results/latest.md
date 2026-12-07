@@ -1,14 +1,14 @@
-_Last run 2026-11-30 · commit `7b1610c` · openai/gpt-oss-120b · BAAI/bge-small-en-v1.5 · Xenova/ms-marco-MiniLM-L-6-v2_
+_Last run 2026-12-07 · commit `d6389c1` · openai/gpt-oss-120b · BAAI/bge-small-en-v1.5 · Xenova/ms-marco-MiniLM-L-6-v2_
 
 | Metric | Result |
 |---|---|
-| Answer accuracy (47 answerable questions) | **98%** |
+| Answer accuracy (47 answerable questions) | **100%** |
 | Multi-hop accuracy | 100% |
 | Correct refusals (8 unanswerable questions) | **100%** |
 | Hallucinated answers to unanswerable questions | 0 |
 | Citation accuracy | 100% |
 | Mean groundedness of shown answers | 99% |
-| Latency p50 / p95 | 1325 ms / 3350 ms |
+| Latency p50 / p95 | 1210 ms / 1893 ms |
 
 **Refusal gate**: which questions each rule would refuse before calling the model. The rest are answered, or refused by the model itself.
 
