@@ -1,4 +1,4 @@
-_Last run 2026-12-07 · commit `d6389c1` · openai/gpt-oss-120b · BAAI/bge-small-en-v1.5 · Xenova/ms-marco-MiniLM-L-6-v2_
+_Last run 2026-12-14 · commit `95301ae` · openai/gpt-oss-120b · BAAI/bge-small-en-v1.5 · Xenova/ms-marco-MiniLM-L-6-v2_
 
 | Metric | Result |
 |---|---|
@@ -8,7 +8,7 @@ _Last run 2026-12-07 · commit `d6389c1` · openai/gpt-oss-120b · BAAI/bge-smal
 | Hallucinated answers to unanswerable questions | 0 |
 | Citation accuracy | 100% |
 | Mean groundedness of shown answers | 99% |
-| Latency p50 / p95 | 1210 ms / 1893 ms |
+| Latency p50 / p95 | 1116 ms / 1717 ms |
 
 **Refusal gate**: which questions each rule would refuse before calling the model. The rest are answered, or refused by the model itself.
 
